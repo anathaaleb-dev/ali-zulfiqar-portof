@@ -115,6 +115,36 @@ const rawWorks = [
     thumbnail: "dashboard-kantin.png",
     url: "https://dashbord-kantin.vercel.app/",
   },
+  {
+    id: "sertifikat-contoh",
+    category: "certificates",
+    title: {
+      id: "NAMA SERTIFIKAT DI SINI",
+      en: "CERTIFICATE NAME HERE",
+    },
+    description: {
+      id: "Diselenggarakan oleh NAMA PENYELENGGARA.",
+      en: "Issued by ORGANIZER NAME.",
+    },
+    year: "2026",
+    thumbnail: "sertifikat-coders-club.jpg",
+    url: "",
+  },
+    {
+    id: "video-pertama",
+    category: "video",
+    title: {
+      id: "JUDUL VIDEO DI SINI",
+      en: "VIDEO TITLE HERE",
+    },
+    description: {
+      id: "Satu kalimat tentang isi video.",
+      en: "One sentence about the video.",
+    },
+    year: "2026",
+    thumbnail: "video-pertama.jpg",
+    url: "https://www.youtube.com/watch?v=ID_VIDEO",
+  },
 ];
 
 // Jangan diubah: bagian ini yang memasangkan nama file dengan gambarnya
